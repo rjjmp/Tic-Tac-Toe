@@ -1,0 +1,113 @@
+body {
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+    text-align: center;
+    animation: parpadeo 2s infinite alternate;
+}
+@keyframes parpadeo{
+    0%{
+        background-color: #fcacac;
+    }
+    50%{
+        background-color: #ba90f1;
+    }
+    100%{
+        background-color: #c48787;
+    }
+}
+
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 5px;
+    width: 90%;
+    max-width: 400px;
+    justify-content: center;
+    margin: 20px auto;
+
+}
+#titulo {
+    color: white;
+    font-size: 40px bold;
+}
+
+.celda {
+    width: 100px;
+    aspect-ratio: 1 / 1;
+    font-size: 4vw;
+    height: 100px;
+    font-weight: bold;
+    cursor: pointer;
+    background: rgb(242, 243, 243);
+    border: 2px solid #000;
+}
+
+#empezarx {
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid #000;
+    font-size: 20px;
+    background: rgb(181, 48, 243);
+    color: white;
+}
+#empezarx:hover{
+    background: #86f353;
+    
+}
+
+#empezar0 {
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid #000;
+    font-size: 20px;
+    background-color: rgb(181, 48, 243);
+    color: white;
+}
+#empezar0:hover{
+    background: #86f353;
+    
+}
+#mensaje {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px;
+    color: white;
+}
+
+#reiniciar {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 24px;
+    background: rgb(181, 48, 243);
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #000;
+    color: white;
+}
+#reiniciar:hover {
+    background: #86f353;
+}
+
+.x {
+    color: #ff0000;
+   
+}
+.o {
+    color: #0000ff;
+}
+@media (max-width: 480px){
+    h1{
+        font-size: 24px;
+    }
+    #mensaje{
+        font-size: 16px;
+
+    }
+    .celda{
+        font-size: 10vw;
+    }
+    button {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}
